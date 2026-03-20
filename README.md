@@ -1,5 +1,5 @@
-##Installera med:
+## Installera med:
 npm install
 
-##Kör med:
+## Kör med:
 npm test
